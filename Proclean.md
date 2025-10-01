@@ -11,6 +11,7 @@
 - [ ] Ensure users are kept logged in for x days via a cookie
 - [ ] Ensure schedules are shown correctly for Staff and it is easy to checkin for a visit (if the schedule is today)
 - [ ] Admin can adjust a schedule (and flip back easily) when things need changing, for example, a different staff member will peform the clean
+- [ ] Add traffic lights so Client and Staff can raise problems/status against a schedule
 
 ## 🧪 SQL / Data Structure
 - [ ] Adjust SQL so Client <> Site is a many-to-many relationship
