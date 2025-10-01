@@ -4,11 +4,13 @@
 - [ ] Clean up codebase and setup for KP (AG)
 - [ ] Make repo private and decide on deployment etc (AG)
 
-## 🛠️ General
+## 🛠️ Front End
 - [ ] Ensure the website is mobile friendly especially for client and staff
 - [ ] Adjust Auth to a simple login and make a page off the users page on Admin to create a new user with role inc. reset password etc
 - [ ] Can we make the menu work better on mobile?
 - [ ] Ensure users are kept logged in for x days via a cookie
+- [ ] Ensure schedules are shown correctly for Staff and it is easy to checkin for a visit (if the schedule is today)
+- [ ] Admin can adjust a schedule (and flip back easily) when things need changing, for example, a different staff member will peform the clean
 
 ## 🧪 SQL / Data Structure
 - [ ] Adjust SQL so Client <> Site is a many-to-many relationship
