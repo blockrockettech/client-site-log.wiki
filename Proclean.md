@@ -10,13 +10,14 @@
 - [ ] Can we make the menu work better on mobile?
 - [ ] Ensure users are kept logged in for x days via a cookie
 
-## 🧪 Testing & QA
-- [ ] Conduct internal testing
-- [ ] Fix reported bugs
+## 🧪 SQL / Data Structure
+- [ ] Adjust SQL so Client <> Site is a many-to-many relationship
+- [ ] Ensure all enum and datatypes in existing sql make sense and are protected
+- [ ] Ensure checklists use checklist items (new table) and not an embedded data structure?
+- [ ] Ensure checklists are generic and we have a new structure that maps a Staff member <> Site <> Checklist called Schedule with the days of week and corresponding visit time
+- [ ] When adding a visit ensure the snapshot of the staff / site / checklist aka Schedule is stored correctly
 
 ## 🚢 Launch
-- [ ] Deploy to production
-- [ ] Write documentation
-- [ ] Announce launch 🎉
+- [ ] Deploy to Vercel for testing
 
 
